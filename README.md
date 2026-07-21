@@ -1,5 +1,3 @@
-## Hi there 👋
-
 ## Hi, I'm Wiktor 👋
 
-- 🎓 PJATK CS
+- 🎓 currently studying CS
